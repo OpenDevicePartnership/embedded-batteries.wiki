@@ -1,10 +1,8 @@
-# embedded-batteries
-
-## Intro
+# Intro
 This library is a set of traits designed to standardize interactions with battery systems in portable electronics. It follows the [Smart Battery System specification](https://sbs-forum.org/specs/sbdat110.pdf) to define generic functions that all battery chargers and all smart batteries (AKA fuel gauge, gas gauge) must implement to enforce a standard interface.
 
-## Design Principles
-### Generic Design Diagram
+# Design Principles
+## Generic Design Diagram
 ```mermaid
     classDiagram
         Application Level Task --> ChargerDriver: non-std calls (ex. MFG)
@@ -60,7 +58,7 @@ This library is a set of traits designed to standardize interactions with batter
         platform-specific-hal: +...()
 ```
 
-### Specific Example Design
+## Specific Example Design
 - App level task: [battery-service](https://github.com/OpenDevicePartnership/embedded-services)
 - Charger driver: [BQ25773](https://github.com/OpenDevicePartnership/bq25773)
 - Smart Battery driver: [BQ40Z50](https://github.com/OpenDevicePartnership/bq40z50)
